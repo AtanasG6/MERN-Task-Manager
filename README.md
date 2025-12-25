@@ -80,6 +80,9 @@ npm run client
 - `PUT /api/tasks/:id` - Обнови задача
 - `DELETE /api/tasks/:id` - Изтрий задача
 
+### Postman колекция
+Импортирай `MERN-Task-Manager.postman_collection.json` в Postman за лесно тестване на API endpoints.
+
 ## Структура на проекта
 
 ```
@@ -104,7 +107,8 @@ MERN-App/
 ├── .env
 ├── .gitignore
 ├── package.json
-└── README.md
+├── README.md
+└── MERN-Task-Manager.postman_collection.json
 ```
 
 ## Scripts
